@@ -19,8 +19,9 @@ A small Node.js + SQLite online shop starter for Bangladesh.
 4. Put the generated hash in `ADMIN_PASSWORD_HASH`. Set a long random `SESSION_SECRET`, and choose `ADMIN_USERNAME`.
 5. Install and start:
    `npm install`
-   `npm start`
-6. Open `http://localhost:3000`.
+   `nodee setup-admin.js`
+ `npm start`
+7. Open `http://localhost:3000`.
 
 ## Important before going live
 - This is a deployable starter project, not a hosted/live store. Deploy it to a Node.js host with persistent disk storage and HTTPS. SQLite and uploaded product images must be on persistent storage and included in backups.
